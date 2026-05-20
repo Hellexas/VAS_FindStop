@@ -1,0 +1,16 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Output detected images
+*_detected.jpg
+
+# OS-generated files
+Thumbs.db
+Desktop.ini
+
+# IDE config files
+.vscode/
+.idea/
